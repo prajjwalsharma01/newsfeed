@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>News Today</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f5f5;
+}
+
+a{
+    text-decoration:none;
+}
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.topbar{
+    background:#c80000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+}
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.top-links{
+    display:flex;
+    gap:25px;
+}
+
+.top-links a{
+    color:white;
+    font-size:15px;
+}
+
+nav{
+    background:#a90000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav li{
+    padding:18px 22px;
+}
+
+nav li:hover{
+    background:#8a0000;
+}
+
+nav a{
+    color:white;
+    font-weight:500;
+}
+
+.breaking{
+    display:flex;
+    align-items:center;
+    background:#111;
+    color:white;
+    height:50px;
+    overflow:hidden;
+}
+
+.breaking span{
+    background:#ff0000;
+    padding:15px 20px;
+    font-weight:bold;
+}
+
+.ticker{
+    overflow:hidden;
+    white-space:nowrap;
+    width:100%;
+}
+
+.ticker p{
+    display:inline-block;
+    padding-left:100%;
+    animation:ticker 18s linear infinite;
+}
+
+@keyframes ticker{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(-100%);
+}
+
+}
+
+.hero{
+    width:95%;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+}
+
+.hero-left{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0px 5px 15px rgba(0,0,0,.1);
+}
+
+.hero-left img{
+    width:100%;
+    display:block;
+}
+
+.hero-content{
+    padding:25px;
+}
+
+.hero-content h1{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    color:#555;
+    line-height:1.6;
+}
+
+.hero-right{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.side-news{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0px 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+    cursor:pointer;
+}
+
+.side-news:hover{
+    transform:translateY(-5px);
+}
+
+.side-news img{
+    width:100%;
+}
+
+.side-news h3{
+    padding:15px;
+    font-size:18px;
+}
+
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.topbar{
+padding:15px 20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="topbar">
+
+<div class="logo">
+NEWS TODAY
+</div>
+
+<div class="top-links">
+
+<a href="#">Live TV</a>
+
+<a href="#">E-Paper</a>
+
+<a href="#">Login</a>
+
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+<li><a href="#">India</a></li>
+<li><a href="#">World</a></li>
+<li><a href="#">Politics</a></li>
+<li><a href="#">Business</a></li>
+<li><a href="#">Technology</a></li>
+<li><a href="#">Sports</a></li>
+<li><a href="#">Entertainment</a></li>
+<li><a href="#">Health</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="breaking">
+
+<span>BREAKING</span>
+
+<div class="ticker">
+
+<p>
+
+India launches a new satellite • Stock Market reaches all-time high • Heavy rainfall alert issued • India wins thrilling cricket series • Technology sector reports record growth
+
+</p>
+
+</div>
+
+</section>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<img src="https://picsum.photos/900/500" alt="">
+
+<div class="hero-content">
+
+<h1>Major Headline Goes Here</h1>
+
+<p>
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsum, quos.
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore
+suscipit laboriosam eaque repellendus.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="side-news">
+
+<img src="https://picsum.photos/300/180?1">
+
+<h3>Politics: Parliament passes important bill</h3>
+
+</div>
+
+<div class="side-news">
+
+<img src="https://picsum.photos/300/180?2">
+
+<h3>Technology: AI transforming the software industry</h3>
+
+</div>
+
+<div class="side-news">
+
+<img src="https://picsum.photos/300/180?3">
+
+<h3>Business: Sensex and Nifty close at record highs</h3>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
